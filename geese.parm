@@ -1,0 +1,36 @@
+# Geese Team factory patrol: parameters loaded on top of ArduPilot's copter.parm (SITL)
+# Lua
+SCR_ENABLE        1
+# smoke alarm switch: RC7 high = smoke here (Scripting1, read by geese.lua)
+RC7_OPTION        300
+# camera trigger on SERVO9 (photos show up as CAM messages in the log and on the Mission Planner map)
+CAM1_TYPE         1
+SERVO9_FUNCTION   10
+# patrol keeps looping (DO_JUMP -1); resume the mission where it was interrupted
+MIS_RESTART       0
+WPNAV_SPD         8
+# (ArduPilot 4.8 names in metres; on 4.6/4.7 use WPNAV_SPEED 800 and RTL_ALT 3500)
+# stock RTL also climbs above the tanks (20 m) before coming home
+RTL_ALT_M         35
+# --- SITL battery: the simulated quad draws ~31 A, so 4000 mAh = ~7.5 min of flight
+SIM_BATT_CAP_AH   4.0
+BATT_CAPACITY     4000
+# use mAh, not voltage (the simulated voltage curve is not realistic)
+BATT_LOW_VOLT     0
+BATT_CRT_VOLT     0
+# stock battery failsafe = last line of defence behind geese.lua: 10 % -> RTL, 5 % -> LAND
+BATT_LOW_MAH      400
+BATT_FS_LOW_ACT   2
+BATT_CRT_MAH      200
+BATT_FS_CRT_ACT   1
+# --- stock failsafes for the factory
+# link lost 5 s -> RTL to the port
+FS_GCS_ENABLE     1
+# EKF/GPS bad (e.g. near steel tanks) -> LAND where it is
+FS_EKF_ACTION     1
+# keep the drone inside the site: 300 m circle, 60 m ceiling -> RTL
+FENCE_ENABLE      1
+FENCE_TYPE        3
+FENCE_RADIUS      300
+FENCE_ALT_MAX     60
+FENCE_ACTION      1
