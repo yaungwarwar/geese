@@ -111,6 +111,7 @@ end
 -- vehicle:set_target_pos_NED()/set_target_location() write into the stock GUIDED mode object, while a custom
 -- mode is a separate GUIDED instance that stays in velocity control, so position targets are ignored
 -- (they return true but the drone does not move). So we run our own position controller here.
+-- Reported: https://github.com/ArduPilot/ardupilot/issues/35708
 local MAX_ACC = 1.5      -- m/s/s: slow down in time before the target
 local KP = 0.8           -- 1/s: velocity per metre of error
 local last_yaw = nil

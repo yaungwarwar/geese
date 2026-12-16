@@ -94,10 +94,12 @@ The companion computer (YOLO etc.) only has to write parameters over MAVLink (PA
 `Copter.cpp` がこれらの指令を標準の GUIDED モード（`mode_guided`）に書き込む一方、カスタムモードは別の
 GUIDED インスタンスで、速度制御（VelAccel）のまま位置目標を読まないためです。速度指令（`set_target_velaccel_NED`）は
 共有されるので効きます。そこで `geese.lua` は Lua 側で位置制御（距離に応じて減速する速度指令）をしています。
+ArduPilot に報告済み: [ArduPilot/ardupilot#35708](https://github.com/ArduPilot/ardupilot/issues/35708)（最小再現スクリプト付き）。
 **Position targets are ignored in Lua custom modes** (ArduPilot 4.8-dev / master, Dec 2026): they return `true` but the
 drone does not move, because `Copter.cpp` writes them into the stock `mode_guided` object while the custom mode is a
 separate GUIDED instance that stays in velocity control. Velocity targets are shared, so `geese.lua` runs its own
 position controller with velocity commands.
+Reported to ArduPilot with a minimal SITL reproduction: [ArduPilot/ardupilot#35708](https://github.com/ArduPilot/ardupilot/issues/35708).
 
 ## 制限と次の一歩 / Limits and next steps
 
