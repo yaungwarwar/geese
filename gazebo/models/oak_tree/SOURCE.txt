@@ -1,0 +1,6 @@
+"Oak tree" by Open Robotics, Gazebo Fuel model OpenRobotics/Oak tree version 7
+https://app.gazebosim.org/OpenRobotics/fuel/models/Oak%20tree
+Licence: CC0-1.0
+Zip SHA-256: ae128176f707b571d2a2a47a1ab6b80596e81d96402501a64f4f28a49543daa5
+Changes: model.sdf URIs model://Oak tree/ rewritten to model://oak_tree/ (install directory without spaces); otherwise unmodified.
+Downloaded from Gazebo Fuel (zip checksum above).
