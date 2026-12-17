@@ -1,0 +1,6 @@
+"Pine Tree" by Open Robotics, Gazebo Fuel model OpenRobotics/Pine Tree version 7
+https://app.gazebosim.org/OpenRobotics/fuel/models/Pine%20Tree
+Licence: CC0-1.0
+Zip SHA-256: 7c862300d9c3ae05fd23678dd59328c8b03feeafe93d5a87cf3879a960986ff0
+Changes: model.sdf URIs model://Pine Tree/ rewritten to model://pine_tree/ (install directory without spaces); otherwise unmodified.
+Downloaded from Gazebo Fuel (zip checksum above).

@@ -59,6 +59,8 @@ python3 test_geese.py           # 自動テスト 6 シナリオ（10 倍速、�
 python3 factory.py              # 工場レイアウトから patrol.waypoints と factory.kml を作り直す
 ```
 
+**Gazebo（3D）:** 工場ワールドで GEESE モードを飛ばせます / fly the GEESE mode in a 3D factory world: [gazebo/README.md](gazebo/README.md)
+
 ## ファイル / Files
 
 | ファイル / File | 内容 / What |
